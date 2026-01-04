@@ -1,0 +1,36 @@
+✓ People database initialized: global_people.db
+✓ Database initialized: global_companies.db
+================================================================================
+🚀 AUTO COLLECTOR STARTED
+================================================================================
+Target: 10,000,000,000 profiles (1000 crores)
+Current: 12 profiles
+================================================================================
+
+
+📊 Batch #1
+   Query: developer
+   Country: United States
+   Current Total: 12 profiles
+
+Fetching real data: developer in United States
+  Fetching from GitHub: developer...
+    Found 30 users, fetching details...
+
+🛑 Stopping auto collector...
+
+🛑 Stopping auto collector...
+    ✅ Collected 14 profiles from GitHub
+  Fetching from OpenCorporates: United States...
+    ⚠️  OpenCorporates API returned 401: {"error":{"message":"Invalid Api Token. Please check your OpenCorporates account"}}
+   ✅ Collected: 14 new profiles
+   📈 New Total: 26 profiles
+   ⏱️  Rate: 0.01 profiles/second
+   🎯 Progress: 12 / 10,000,000,000 (0.00000012%)
+
+================================================================================
+✅ AUTO COLLECTOR STOPPED
+================================================================================
+Final Total: 26 profiles
+Total Collected This Session: 14 profiles
+================================================================================

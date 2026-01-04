@@ -1,0 +1,486 @@
+{
+  "visible_web_sources": {
+    "social_media_platforms": {
+      "linkedin": {
+        "name": "LinkedIn",
+        "description": "Professional network, 900M+ users",
+        "api_available": true,
+        "api_url": "https://api.linkedin.com/v2",
+        "coverage": "Global professionals",
+        "data_points": ["profile", "company", "connections", "experience", "education"],
+        "access": "API key required",
+        "cost": "Enterprise pricing",
+        "user_count": 900000000
+      },
+      "twitter": {
+        "name": "Twitter/X",
+        "description": "Social media, 450M+ users",
+        "api_available": true,
+        "api_url": "https://api.twitter.com/2",
+        "coverage": "Global",
+        "data_points": ["profile", "tweets", "followers", "following"],
+        "access": "API key required",
+        "cost": "Free tier + paid",
+        "user_count": 450000000
+      },
+      "facebook": {
+        "name": "Facebook",
+        "description": "Social network, 3B+ users",
+        "api_available": true,
+        "api_url": "https://graph.facebook.com",
+        "coverage": "Global",
+        "data_points": ["profile", "pages", "groups"],
+        "access": "Limited API access",
+        "cost": "Free (limited)",
+        "user_count": 3000000000
+      },
+      "instagram": {
+        "name": "Instagram",
+        "description": "Photo sharing, 2B+ users",
+        "api_available": true,
+        "api_url": "https://graph.instagram.com",
+        "coverage": "Global",
+        "data_points": ["profile", "posts", "followers"],
+        "access": "API key required",
+        "user_count": 2000000000
+      },
+      "github": {
+        "name": "GitHub",
+        "description": "Developer platform, 100M+ users",
+        "api_available": true,
+        "api_url": "https://api.github.com",
+        "coverage": "Developers globally",
+        "data_points": ["profile", "repositories", "contributions"],
+        "access": "API key (free tier available)",
+        "user_count": 100000000
+      },
+      "youtube": {
+        "name": "YouTube",
+        "description": "Video platform, 2.7B+ users",
+        "api_available": true,
+        "api_url": "https://www.googleapis.com/youtube/v3",
+        "coverage": "Global",
+        "data_points": ["channel", "videos", "subscribers"],
+        "access": "API key required",
+        "user_count": 2700000000
+      },
+      "tiktok": {
+        "name": "TikTok",
+        "description": "Short video platform, 1B+ users",
+        "api_available": true,
+        "coverage": "Global",
+        "data_points": ["profile", "videos", "followers"],
+        "access": "API key required",
+        "user_count": 1000000000
+      },
+      "reddit": {
+        "name": "Reddit",
+        "description": "Discussion platform, 430M+ users",
+        "api_available": true,
+        "api_url": "https://www.reddit.com/api",
+        "coverage": "Global",
+        "data_points": ["profile", "posts", "comments"],
+        "access": "API key (free tier)",
+        "user_count": 430000000
+      }
+    },
+    "professional_networks": {
+      "angellist": {
+        "name": "AngelList",
+        "description": "Startup and investor network",
+        "api_available": false,
+        "web_scraping": true,
+        "coverage": "Startups, investors",
+        "data_points": ["profile", "investments", "companies"],
+        "user_count": 10000000
+      },
+      "crunchbase": {
+        "name": "Crunchbase",
+        "description": "Business database, 1.2M+ executives",
+        "api_available": true,
+        "coverage": "Business professionals",
+        "data_points": ["profile", "company", "investments"],
+        "user_count": 1200000
+      },
+      "pitchbook": {
+        "name": "PitchBook",
+        "description": "Private market data",
+        "api_available": true,
+        "coverage": "Investors, executives",
+        "data_points": ["profile", "investments", "companies"]
+      },
+      "behance": {
+        "name": "Behance",
+        "description": "Creative portfolio platform",
+        "api_available": true,
+        "coverage": "Creative professionals",
+        "data_points": ["profile", "portfolio"]
+      },
+      "dribbble": {
+        "name": "Dribbble",
+        "description": "Designer community",
+        "api_available": true,
+        "coverage": "Designers",
+        "data_points": ["profile", "shots"]
+      }
+    },
+    "public_databases": {
+      "opencorporates": {
+        "name": "OpenCorporates",
+        "description": "200M+ companies, officer data",
+        "api_available": true,
+        "coverage": "Company officers globally",
+        "data_points": ["officer", "company", "role"]
+      },
+      "government_registries": {
+        "name": "Government Business Registries",
+        "description": "Official company registries",
+        "api_available": "Varies",
+        "coverage": "Country-specific",
+        "data_points": ["officer", "director", "company"]
+      },
+      "sec_edgar": {
+        "name": "SEC EDGAR",
+        "description": "US public company filings",
+        "api_available": true,
+        "coverage": "US public companies",
+        "data_points": ["executive", "company", "filing"]
+      },
+      "companies_house": {
+        "name": "UK Companies House",
+        "description": "UK company registry",
+        "api_available": true,
+        "coverage": "UK companies",
+        "data_points": ["officer", "company"]
+      }
+    },
+    "email_databases": {
+      "hunter_io": {
+        "name": "Hunter.io",
+        "description": "Email finder and verifier",
+        "api_available": true,
+        "coverage": "Global",
+        "data_points": ["email", "name", "company"]
+      },
+      "clearbit": {
+        "name": "Clearbit",
+        "description": "Enrichment API",
+        "api_available": true,
+        "coverage": "Global",
+        "data_points": ["email", "profile", "company"]
+      },
+      "apollo_io": {
+        "name": "Apollo.io",
+        "description": "B2B database",
+        "api_available": true,
+        "coverage": "B2B professionals",
+        "data_points": ["email", "profile", "company"]
+      },
+      "zoominfo": {
+        "name": "ZoomInfo",
+        "description": "B2B database, 100M+ contacts",
+        "api_available": true,
+        "coverage": "B2B professionals",
+        "data_points": ["email", "profile", "company"],
+        "user_count": 100000000
+      }
+    },
+    "people_search_engines": {
+      "pipl": {
+        "name": "Pipl",
+        "description": "People search engine",
+        "api_available": true,
+        "coverage": "Global",
+        "data_points": ["profile", "email", "social"]
+      },
+      "truepeoplesearch": {
+        "name": "TruePeopleSearch",
+        "description": "People search",
+        "api_available": false,
+        "web_scraping": true,
+        "coverage": "US primarily"
+      },
+      "whitepages": {
+        "name": "WhitePages",
+        "description": "People directory",
+        "api_available": true,
+        "coverage": "US, Canada",
+        "data_points": ["name", "address", "phone"]
+      }
+    }
+  },
+  "deep_web_sources": {
+    "academic_databases": {
+      "google_scholar": {
+        "name": "Google Scholar",
+        "description": "Academic publications, 400M+ profiles",
+        "api_available": false,
+        "web_scraping": true,
+        "coverage": "Researchers, academics globally",
+        "data_points": ["profile", "publications", "affiliation"],
+        "user_count": 400000000
+      },
+      "orcid": {
+        "name": "ORCID",
+        "description": "Researcher identifiers, 10M+ profiles",
+        "api_available": true,
+        "api_url": "https://pub.orcid.org/v3",
+        "coverage": "Researchers globally",
+        "data_points": ["profile", "publications", "affiliation"],
+        "user_count": 10000000
+      },
+      "researchgate": {
+        "name": "ResearchGate",
+        "description": "Research network, 20M+ users",
+        "api_available": false,
+        "web_scraping": true,
+        "coverage": "Researchers",
+        "data_points": ["profile", "publications", "affiliation"],
+        "user_count": 20000000
+      },
+      "academia_edu": {
+        "name": "Academia.edu",
+        "description": "Academic platform, 200M+ users",
+        "api_available": false,
+        "web_scraping": true,
+        "coverage": "Academics",
+        "data_points": ["profile", "publications"],
+        "user_count": 200000000
+      },
+      "pubmed": {
+        "name": "PubMed",
+        "description": "Medical research database",
+        "api_available": true,
+        "api_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+        "coverage": "Medical researchers",
+        "data_points": ["author", "publications"]
+      },
+      "ieee_xplore": {
+        "name": "IEEE Xplore",
+        "description": "Engineering database",
+        "api_available": true,
+        "coverage": "Engineers, researchers",
+        "data_points": ["author", "publications"]
+      }
+    },
+    "government_databases": {
+      "census_data": {
+        "name": "Census Data",
+        "description": "Government census records",
+        "api_available": true,
+        "coverage": "Country-specific",
+        "data_points": ["demographics", "location"]
+      },
+      "voter_registration": {
+        "name": "Voter Registration",
+        "description": "Public voter records",
+        "api_available": "Varies by country",
+        "coverage": "Country-specific",
+        "data_points": ["name", "address", "age"]
+      },
+      "property_records": {
+        "name": "Property Records",
+        "description": "Public property ownership",
+        "api_available": "Varies",
+        "coverage": "Property owners",
+        "data_points": ["owner", "property", "address"]
+      },
+      "court_records": {
+        "name": "Court Records",
+        "description": "Public court filings",
+        "api_available": "Varies",
+        "coverage": "Litigants",
+        "data_points": ["name", "case", "date"]
+      },
+      "business_licenses": {
+        "name": "Business Licenses",
+        "description": "Public business license records",
+        "api_available": "Varies",
+        "coverage": "Business owners",
+        "data_points": ["owner", "business", "license"]
+      }
+    },
+    "institutional_databases": {
+      "university_directories": {
+        "name": "University Directories",
+        "description": "Student and faculty directories",
+        "api_available": "Varies",
+        "coverage": "Students, faculty",
+        "data_points": ["name", "email", "affiliation"]
+      },
+      "professional_associations": {
+        "name": "Professional Associations",
+        "description": "Member directories",
+        "api_available": "Varies",
+        "coverage": "Professionals by field",
+        "data_points": ["member", "credentials", "contact"]
+      },
+      "medical_licenses": {
+        "name": "Medical License Databases",
+        "description": "Licensed medical professionals",
+        "api_available": "Varies",
+        "coverage": "Medical professionals",
+        "data_points": ["name", "license", "specialty"]
+      },
+      "bar_associations": {
+        "name": "Bar Associations",
+        "description": "Licensed attorneys",
+        "api_available": "Varies",
+        "coverage": "Attorneys",
+        "data_points": ["name", "bar_number", "practice"]
+      }
+    },
+    "financial_databases": {
+      "sec_filings": {
+        "name": "SEC Filings",
+        "description": "US securities filings",
+        "api_available": true,
+        "coverage": "US public company executives",
+        "data_points": ["executive", "company", "compensation"]
+      },
+      "finra": {
+        "name": "FINRA",
+        "description": "Financial industry professionals",
+        "api_available": true,
+        "coverage": "Financial advisors",
+        "data_points": ["advisor", "firm", "credentials"]
+      },
+      "cfpb": {
+        "name": "CFPB",
+        "description": "Consumer financial protection",
+        "api_available": true,
+        "coverage": "Financial services",
+        "data_points": ["company", "executive"]
+      }
+    }
+  },
+  "dark_web_sources": {
+    "note": "Dark web access requires specialized tools (Tor, etc.) and has significant legal/ethical considerations. Only publicly available, legal data should be collected.",
+    "legal_considerations": [
+      "Only access publicly available data",
+      "Respect terms of service",
+      "Comply with GDPR and privacy laws",
+      "Do not access illegal marketplaces",
+      "Do not collect personal data without consent where required"
+    ],
+    "tor_networks": {
+      "description": "Onion networks (requires Tor browser)",
+      "legal_status": "Legal to access, but content varies",
+      "recommendation": "Use only for legitimate research with proper authorization"
+    },
+    "i2p_networks": {
+      "description": "Invisible Internet Project",
+      "legal_status": "Legal network, content varies",
+      "recommendation": "Use only for legitimate purposes"
+    }
+  },
+  "specialized_investor_sources": {
+    "vc_databases": {
+      "crunchbase_investors": {
+        "name": "Crunchbase Investors",
+        "description": "350K+ investor profiles",
+        "api_available": true,
+        "coverage": "VCs, angels, investors",
+        "data_points": ["investor", "portfolio", "focus"],
+        "user_count": 350000
+      },
+      "pitchbook_investors": {
+        "name": "PitchBook Investors",
+        "description": "Comprehensive investor database",
+        "api_available": true,
+        "coverage": "VCs, PEs, investors",
+        "data_points": ["investor", "portfolio", "deals"]
+      },
+      "angellist_investors": {
+        "name": "AngelList Investors",
+        "description": "Angel and VC investors",
+        "api_available": false,
+        "web_scraping": true,
+        "coverage": "Startup investors",
+        "data_points": ["investor", "investments", "focus"]
+      },
+      "family_office_databases": {
+        "name": "Family Office Databases",
+        "description": "22K+ family offices",
+        "api_available": true,
+        "coverage": "Family offices",
+        "data_points": ["family_office", "principals", "investments"],
+        "user_count": 22000
+      }
+    },
+    "crypto_investors": {
+      "etherscan": {
+        "name": "Etherscan",
+        "description": "Ethereum blockchain explorer",
+        "api_available": true,
+        "coverage": "Crypto investors",
+        "data_points": ["wallet", "transactions", "holdings"]
+      },
+      "bitcoin_explorers": {
+        "name": "Bitcoin Explorers",
+        "description": "Bitcoin blockchain data",
+        "api_available": true,
+        "coverage": "Bitcoin users",
+        "data_points": ["address", "transactions"]
+      }
+    }
+  },
+  "collection_strategy": {
+    "priority_sources": [
+      "linkedin",
+      "crunchbase",
+      "opencorporates",
+      "government_registries",
+      "email_databases",
+      "academic_databases"
+    ],
+    "collection_methods": [
+      "API access (preferred)",
+      "Web scraping (where legal and ethical)",
+      "Public database downloads",
+      "Government data access",
+      "Institutional partnerships"
+    ],
+    "scale_targets": {
+      "visible_web": "8-9 billion profiles",
+      "deep_web": "500M-1B profiles",
+      "total_target": "10 billion people (1000 crores)"
+    },
+    "data_validation": [
+      "Cross-reference multiple sources",
+      "Verify email addresses",
+      "Check for duplicates",
+      "Validate social media profiles",
+      "Confirm professional credentials"
+    ]
+  },
+  "legal_and_ethical": {
+    "privacy_laws": [
+      "GDPR (EU)",
+      "CCPA (California)",
+      "PIPEDA (Canada)",
+      "Country-specific privacy laws"
+    ],
+    "best_practices": [
+      "Only collect publicly available data",
+      "Respect robots.txt",
+      "Implement rate limiting",
+      "Obtain consent where required",
+      "Provide opt-out mechanisms",
+      "Secure data storage",
+      "Regular data audits"
+    ],
+    "prohibited": [
+      "Accessing private accounts without authorization",
+      "Scraping private data",
+      "Violating terms of service",
+      "Collecting data from illegal sources",
+      "Selling personal data without consent"
+    ]
+  }
+}
+
+
+
+
+

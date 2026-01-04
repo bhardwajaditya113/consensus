@@ -1,0 +1,22 @@
+{
+  "keys": {
+    "linkedin": [],
+    "crunchbase": [],
+    "twitter": [],
+    "github": [],
+    "hunter_io": [],
+    "clearbit": [],
+    "google_places": [],
+    "opencorporates": []
+  },
+  "rate_limits": {
+    "linkedin": 100,
+    "crunchbase": 50,
+    "twitter": 300,
+    "github": 5000,
+    "hunter_io": 100,
+    "clearbit": 200,
+    "google_places": 50,
+    "opencorporates": 100
+  }
+}

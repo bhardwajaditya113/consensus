@@ -1,0 +1,145 @@
+{
+  "data_sources": {
+    "crunchbase": {
+      "name": "Crunchbase",
+      "description": "3.1M+ global organizations, 1.2M+ executive contacts",
+      "api_available": true,
+      "api_url": "https://api.crunchbase.com/v4",
+      "requires_key": true,
+      "coverage": "Global",
+      "data_points": ["company", "founder", "ceo", "cfo", "investors", "funding"],
+      "cost": "Paid subscription"
+    },
+    "opencorporates": {
+      "name": "OpenCorporates",
+      "description": "Largest open database of companies in the world",
+      "api_available": true,
+      "api_url": "https://api.opencorporates.com",
+      "requires_key": true,
+      "coverage": "130+ jurisdictions",
+      "data_points": ["company", "officers", "directors"],
+      "cost": "Free tier available, paid for bulk"
+    },
+    "pitchbook": {
+      "name": "PitchBook",
+      "description": "Private market data, VC/PE, M&A",
+      "api_available": true,
+      "requires_key": true,
+      "coverage": "Global",
+      "data_points": ["company", "founder", "ceo", "cfo", "investors", "funding"],
+      "cost": "Enterprise subscription"
+    },
+    "cb_insights": {
+      "name": "CB Insights",
+      "description": "Market intelligence on private companies",
+      "api_available": true,
+      "requires_key": true,
+      "coverage": "Global",
+      "data_points": ["company", "executives", "investors"],
+      "cost": "Paid subscription"
+    },
+    "linkedin": {
+      "name": "LinkedIn",
+      "description": "Professional network, company pages",
+      "api_available": true,
+      "api_url": "https://api.linkedin.com",
+      "requires_key": true,
+      "coverage": "Global",
+      "data_points": ["company", "employees", "executives"],
+      "cost": "API access required"
+    },
+    "google_places": {
+      "name": "Google Places API",
+      "description": "Business listings globally",
+      "api_available": true,
+      "api_url": "https://maps.googleapis.com/maps/api/place",
+      "requires_key": true,
+      "coverage": "Global",
+      "data_points": ["business", "location", "contact"],
+      "cost": "Pay per use"
+    },
+    "y_combinator": {
+      "name": "Y Combinator",
+      "description": "Startup database",
+      "api_available": false,
+      "web_scraping": true,
+      "coverage": "Startups",
+      "data_points": ["startup", "founder", "investors"],
+      "cost": "Free"
+    },
+    "angellist": {
+      "name": "AngelList",
+      "description": "Startup and investor network",
+      "api_available": false,
+      "web_scraping": true,
+      "coverage": "Startups, investors",
+      "data_points": ["startup", "founder", "investors"],
+      "cost": "Free"
+    },
+    "government_registries": {
+      "name": "Government Business Registries",
+      "description": "Official business registries by country",
+      "api_available": "Varies by country",
+      "coverage": "Country-specific",
+      "data_points": ["company", "registration", "officers"],
+      "cost": "Free (most countries)",
+      "countries": {
+        "United States": "https://www.sec.gov/edgar/searchedgar/companysearch.html",
+        "United Kingdom": "https://beta.companieshouse.gov.uk/",
+        "India": "https://www.mca.gov.in/content/mca/global/en/home.html",
+        "Germany": "https://www.handelsregister.de/",
+        "France": "https://www.infogreffe.fr/",
+        "Australia": "https://asic.gov.au/",
+        "Canada": "https://www.ic.gc.ca/app/scr/cc/CorporationsCanada/"
+      }
+    },
+    "world_bank": {
+      "name": "World Bank Enterprise Surveys",
+      "description": "Business environment data",
+      "api_available": true,
+      "coverage": "140+ countries",
+      "data_points": ["company", "sector", "size"],
+      "cost": "Free"
+    },
+    "unesco": {
+      "name": "UNESCO Institute for Statistics",
+      "description": "Education and research organizations",
+      "api_available": true,
+      "coverage": "Global",
+      "data_points": ["organization", "education"],
+      "cost": "Free"
+    }
+  },
+  "collection_strategy": {
+    "priority_sources": [
+      "opencorporates",
+      "government_registries",
+      "crunchbase",
+      "linkedin"
+    ],
+    "collection_methods": [
+      "API access",
+      "Web scraping (where legal)",
+      "Government data downloads",
+      "Public datasets"
+    ],
+    "data_validation": [
+      "Cross-reference multiple sources",
+      "Verify official registries",
+      "Check for duplicates",
+      "Validate contact information"
+    ]
+  },
+  "scale_considerations": {
+    "estimated_companies_global": 359000000,
+    "target_population": 10000000000,
+    "data_collection_approach": "Incremental, country-by-country",
+    "storage_requirements": "Database + CSV exports",
+    "update_frequency": "Continuous"
+  }
+}
+
+
+
+
+

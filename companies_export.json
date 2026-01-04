@@ -1,0 +1,350 @@
+{
+  "export_date": "2025-12-12T03:29:04.605951",
+  "total_companies": 6,
+  "companies": [
+    {
+      "company_id": "sample_001",
+      "name": "Example Tech Corp",
+      "country": "United States",
+      "industry": "Software and Internet",
+      "subindustry": "Software",
+      "company_type": "Company",
+      "founded_year": 2020,
+      "website": "https://example.com",
+      "revenue": "$10M",
+      "employees": 50,
+      "status": "Active",
+      "data_source": "Manual Entry",
+      "last_updated": "2025-12-12T03:24:44.093358",
+      "verification_status": "Verified",
+      "leadership": [
+        {
+          "id": 1,
+          "company_id": "sample_001",
+          "role": "Founder",
+          "name": "John Doe",
+          "linkedin": "linkedin.com/in/johndoe",
+          "email": "john@example.com"
+        },
+        {
+          "id": 2,
+          "company_id": "sample_001",
+          "role": "CEO",
+          "name": "Jane Smith",
+          "linkedin": "linkedin.com/in/janesmith",
+          "email": "jane@example.com"
+        },
+        {
+          "id": 3,
+          "company_id": "sample_001",
+          "role": "CFO",
+          "name": "Bob Johnson",
+          "linkedin": "linkedin.com/in/bobjohnson",
+          "email": "bob@example.com"
+        }
+      ],
+      "investors": [
+        {
+          "id": 1,
+          "company_id": "sample_001",
+          "investor_name": "VC Fund A",
+          "investor_type": "VC",
+          "investment_amount": "$5M",
+          "investment_date": "2021-01-01"
+        },
+        {
+          "id": 2,
+          "company_id": "sample_001",
+          "investor_name": "Angel Investor B",
+          "investor_type": "Angel",
+          "investment_amount": "$1M",
+          "investment_date": "2020-06-01"
+        }
+      ]
+    },
+    {
+      "company_id": "083621433acd",
+      "name": "Tech Innovations Inc",
+      "country": "United States",
+      "industry": "Software and Internet",
+      "subindustry": "Software",
+      "company_type": "Company",
+      "founded_year": 2021,
+      "website": "https://techinnovationsinc.com",
+      "revenue": "$15M",
+      "employees": 70,
+      "status": "Active",
+      "data_source": "Sample Data",
+      "last_updated": "2025-12-12T03:27:26.631597",
+      "verification_status": "Sample",
+      "leadership": [
+        {
+          "id": 4,
+          "company_id": "083621433acd",
+          "role": "Founder",
+          "name": "John Smith",
+          "linkedin": "linkedin.com/in/johnsmith",
+          "email": "john@techinnovations.com"
+        },
+        {
+          "id": 5,
+          "company_id": "083621433acd",
+          "role": "CEO",
+          "name": "Jane Doe",
+          "linkedin": "linkedin.com/in/janedoe",
+          "email": "jane@techinnovations.com"
+        },
+        {
+          "id": 6,
+          "company_id": "083621433acd",
+          "role": "CFO",
+          "name": "Bob Johnson",
+          "linkedin": "linkedin.com/in/bobjohnson",
+          "email": "bob@techinnovations.com"
+        }
+      ],
+      "investors": [
+        {
+          "id": 3,
+          "company_id": "083621433acd",
+          "investor_name": "Sequoia Capital",
+          "investor_type": "VC",
+          "investment_amount": "$10M",
+          "investment_date": "2022-01-15"
+        },
+        {
+          "id": 4,
+          "company_id": "083621433acd",
+          "investor_name": "Accel Partners",
+          "investor_type": "VC",
+          "investment_amount": "$5M",
+          "investment_date": "2021-06-01"
+        }
+      ]
+    },
+    {
+      "company_id": "785218580e2c",
+      "name": "Green Energy Solutions",
+      "country": "Germany",
+      "industry": "Renewable Energy",
+      "subindustry": "Solar Energy",
+      "company_type": "Company",
+      "founded_year": 2022,
+      "website": "https://greenenergysolutions.com",
+      "revenue": "$20M",
+      "employees": 90,
+      "status": "Active",
+      "data_source": "Sample Data",
+      "last_updated": "2025-12-12T03:27:26.662267",
+      "verification_status": "Sample",
+      "leadership": [
+        {
+          "id": 7,
+          "company_id": "785218580e2c",
+          "role": "Founder",
+          "name": "Hans Mueller",
+          "linkedin": "linkedin.com/in/hansmueller",
+          "email": "hans@greenenergy.de"
+        },
+        {
+          "id": 8,
+          "company_id": "785218580e2c",
+          "role": "CEO",
+          "name": "Anna Schmidt",
+          "linkedin": "linkedin.com/in/annaschmidt",
+          "email": "anna@greenenergy.de"
+        },
+        {
+          "id": 9,
+          "company_id": "785218580e2c",
+          "role": "CFO",
+          "name": "Klaus Weber",
+          "linkedin": "linkedin.com/in/klausweber",
+          "email": "klaus@greenenergy.de"
+        }
+      ],
+      "investors": [
+        {
+          "id": 5,
+          "company_id": "785218580e2c",
+          "investor_name": "European Energy Fund",
+          "investor_type": "VC",
+          "investment_amount": "\u20ac15M",
+          "investment_date": "2023-03-20"
+        }
+      ]
+    },
+    {
+      "company_id": "937849ba2dfd",
+      "name": "Digital Services Ltd",
+      "country": "India",
+      "industry": "Software and Internet",
+      "subindustry": "IT & ITES",
+      "company_type": "Company",
+      "founded_year": 2023,
+      "website": "https://digitalservicesltd.com",
+      "revenue": "$25M",
+      "employees": 110,
+      "status": "Active",
+      "data_source": "Sample Data",
+      "last_updated": "2025-12-12T03:27:26.699535",
+      "verification_status": "Sample",
+      "leadership": [
+        {
+          "id": 10,
+          "company_id": "937849ba2dfd",
+          "role": "Founder",
+          "name": "Rajesh Kumar",
+          "linkedin": "linkedin.com/in/rajeshkumar",
+          "email": "rajesh@digitalservices.in"
+        },
+        {
+          "id": 11,
+          "company_id": "937849ba2dfd",
+          "role": "CEO",
+          "name": "Priya Sharma",
+          "linkedin": "linkedin.com/in/priyasharma",
+          "email": "priya@digitalservices.in"
+        },
+        {
+          "id": 12,
+          "company_id": "937849ba2dfd",
+          "role": "CFO",
+          "name": "Amit Patel",
+          "linkedin": "linkedin.com/in/amitpatel",
+          "email": "amit@digitalservices.in"
+        }
+      ],
+      "investors": [
+        {
+          "id": 6,
+          "company_id": "937849ba2dfd",
+          "investor_name": "Tiger Global",
+          "investor_type": "VC",
+          "investment_amount": "$20M",
+          "investment_date": "2023-05-10"
+        },
+        {
+          "id": 7,
+          "company_id": "937849ba2dfd",
+          "investor_name": "SoftBank",
+          "investor_type": "VC",
+          "investment_amount": "$50M",
+          "investment_date": "2023-08-15"
+        }
+      ]
+    },
+    {
+      "company_id": "3a1caffffce4",
+      "name": "Biotech Research Corp",
+      "country": "United Kingdom",
+      "industry": "Biotechnology and Life Sciences",
+      "subindustry": "Biotechnology",
+      "company_type": "Company",
+      "founded_year": 2024,
+      "website": "https://biotechresearchcorp.com",
+      "revenue": "$30M",
+      "employees": 130,
+      "status": "Active",
+      "data_source": "Sample Data",
+      "last_updated": "2025-12-12T03:27:26.744923",
+      "verification_status": "Sample",
+      "leadership": [
+        {
+          "id": 13,
+          "company_id": "3a1caffffce4",
+          "role": "Founder",
+          "name": "Dr. Sarah Williams",
+          "linkedin": "linkedin.com/in/sarahwilliams",
+          "email": "sarah@biotechresearch.co.uk"
+        },
+        {
+          "id": 14,
+          "company_id": "3a1caffffce4",
+          "role": "CEO",
+          "name": "Dr. Michael Brown",
+          "linkedin": "linkedin.com/in/michaelbrown",
+          "email": "michael@biotechresearch.co.uk"
+        },
+        {
+          "id": 15,
+          "company_id": "3a1caffffce4",
+          "role": "CFO",
+          "name": "David Taylor",
+          "linkedin": "linkedin.com/in/davidtaylor",
+          "email": "david@biotechresearch.co.uk"
+        }
+      ],
+      "investors": [
+        {
+          "id": 8,
+          "company_id": "3a1caffffce4",
+          "investor_name": "Oxford Sciences Innovation",
+          "investor_type": "VC",
+          "investment_amount": "\u00a325M",
+          "investment_date": "2022-11-30"
+        },
+        {
+          "id": 9,
+          "company_id": "3a1caffffce4",
+          "investor_name": "Imperial Innovations",
+          "investor_type": "VC",
+          "investment_amount": "\u00a310M",
+          "investment_date": "2021-09-15"
+        }
+      ]
+    },
+    {
+      "company_id": "3c4824ba757c",
+      "name": "Manufacturing Excellence Co",
+      "country": "China",
+      "industry": "Manufacturing",
+      "subindustry": "Electronics Manufacturing",
+      "company_type": "Company",
+      "founded_year": 2025,
+      "website": "https://manufacturingexcellenceco.com",
+      "revenue": "$35M",
+      "employees": 150,
+      "status": "Active",
+      "data_source": "Sample Data",
+      "last_updated": "2025-12-12T03:27:26.785578",
+      "verification_status": "Sample",
+      "leadership": [
+        {
+          "id": 16,
+          "company_id": "3c4824ba757c",
+          "role": "Founder",
+          "name": "Li Wei",
+          "linkedin": "linkedin.com/in/liwei",
+          "email": "liwei@manufacturingexcellence.cn"
+        },
+        {
+          "id": 17,
+          "company_id": "3c4824ba757c",
+          "role": "CEO",
+          "name": "Zhang Min",
+          "linkedin": "linkedin.com/in/zhangmin",
+          "email": "zhangmin@manufacturingexcellence.cn"
+        },
+        {
+          "id": 18,
+          "company_id": "3c4824ba757c",
+          "role": "CFO",
+          "name": "Wang Lei",
+          "linkedin": "linkedin.com/in/wanglei",
+          "email": "wanglei@manufacturingexcellence.cn"
+        }
+      ],
+      "investors": [
+        {
+          "id": 10,
+          "company_id": "3c4824ba757c",
+          "investor_name": "China Investment Corp",
+          "investor_type": "Sovereign Fund",
+          "investment_amount": "$100M",
+          "investment_date": "2023-01-20"
+        }
+      ]
+    }
+  ]
+}

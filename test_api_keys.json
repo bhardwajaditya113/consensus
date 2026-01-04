@@ -1,0 +1,89 @@
+{
+  "keys": {
+    "linkedin": [
+      {
+        "key": "simulated_linkedin_key_1",
+        "name": "LinkedIn Key 1",
+        "added": "2025-12-12T12:45:05.630869"
+      },
+      {
+        "key": "simulated_linkedin_key_2",
+        "name": "LinkedIn Key 2",
+        "added": "2025-12-12T12:45:05.631115"
+      },
+      {
+        "key": "simulated_linkedin_key_3",
+        "name": "LinkedIn Key 3",
+        "added": "2025-12-12T12:45:05.631339"
+      },
+      {
+        "key": "simulated_linkedin_key_4",
+        "name": "LinkedIn Key 4",
+        "added": "2025-12-12T12:45:05.631578"
+      },
+      {
+        "key": "simulated_linkedin_key_5",
+        "name": "LinkedIn Key 5",
+        "added": "2025-12-12T12:45:05.631826"
+      },
+      {
+        "key": "simulated_linkedin_key_1",
+        "name": "LinkedIn Key 1",
+        "added": "2025-12-12T12:45:20.520234"
+      },
+      {
+        "key": "simulated_linkedin_key_2",
+        "name": "LinkedIn Key 2",
+        "added": "2025-12-12T12:45:20.522037"
+      },
+      {
+        "key": "simulated_linkedin_key_3",
+        "name": "LinkedIn Key 3",
+        "added": "2025-12-12T12:45:20.522723"
+      },
+      {
+        "key": "simulated_linkedin_key_4",
+        "name": "LinkedIn Key 4",
+        "added": "2025-12-12T12:45:20.523105"
+      },
+      {
+        "key": "simulated_linkedin_key_5",
+        "name": "LinkedIn Key 5",
+        "added": "2025-12-12T12:45:20.523455"
+      }
+    ],
+    "crunchbase": [
+      {
+        "key": "simulated_crunchbase_key_1",
+        "name": "Crunchbase Key 1",
+        "added": "2025-12-12T12:45:05.632236"
+      },
+      {
+        "key": "simulated_crunchbase_key_2",
+        "name": "Crunchbase Key 2",
+        "added": "2025-12-12T12:45:05.632858"
+      },
+      {
+        "key": "simulated_crunchbase_key_3",
+        "name": "Crunchbase Key 3",
+        "added": "2025-12-12T12:45:05.633508"
+      },
+      {
+        "key": "simulated_crunchbase_key_1",
+        "name": "Crunchbase Key 1",
+        "added": "2025-12-12T12:45:20.523816"
+      },
+      {
+        "key": "simulated_crunchbase_key_2",
+        "name": "Crunchbase Key 2",
+        "added": "2025-12-12T12:45:20.524231"
+      },
+      {
+        "key": "simulated_crunchbase_key_3",
+        "name": "Crunchbase Key 3",
+        "added": "2025-12-12T12:45:20.524638"
+      }
+    ]
+  },
+  "rate_limits": {}
+}

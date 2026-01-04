@@ -1,0 +1,116 @@
+{
+  "dashboard": {
+    "title": "Consensus Platform - Collection Monitoring",
+    "tags": ["consensus", "collection", "monitoring"],
+    "timezone": "browser",
+    "panels": [
+      {
+        "id": 1,
+        "title": "Profiles Collected Over Time",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "sum(rate(profiles_collected_total[5m]))",
+            "legendFormat": "Profiles/sec"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0}
+      },
+      {
+        "id": 2,
+        "title": "Collection Requests by Source",
+        "type": "piechart",
+        "targets": [
+          {
+            "expr": "sum(collection_requests_total) by (source)",
+            "legendFormat": "{{source}}"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0}
+      },
+      {
+        "id": 3,
+        "title": "API Calls by Service",
+        "type": "bargraph",
+        "targets": [
+          {
+            "expr": "sum(api_calls_total) by (service)",
+            "legendFormat": "{{service}}"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 8}
+      },
+      {
+        "id": 4,
+        "title": "Collection Errors",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "sum(rate(collection_errors_total[5m])) by (error_type)",
+            "legendFormat": "{{error_type}}"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 8}
+      },
+      {
+        "id": 5,
+        "title": "Database Size",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "database_size_profiles",
+            "legendFormat": "Profiles"
+          },
+          {
+            "expr": "database_size_companies",
+            "legendFormat": "Companies"
+          }
+        ],
+        "gridPos": {"h": 4, "w": 6, "x": 0, "y": 16}
+      },
+      {
+        "id": 6,
+        "title": "Active Collections",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "sum(active_collections)",
+            "legendFormat": "Active"
+          }
+        ],
+        "gridPos": {"h": 4, "w": 6, "x": 6, "y": 16}
+      },
+      {
+        "id": 7,
+        "title": "Profiles per Second",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "sum(profiles_per_second)",
+            "legendFormat": "Profiles/sec"
+          }
+        ],
+        "gridPos": {"h": 4, "w": 6, "x": 12, "y": 16}
+      },
+      {
+        "id": 8,
+        "title": "Collection Duration",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.95, sum(rate(collection_duration_seconds_bucket[5m])) by (le, source))",
+            "legendFormat": "P95 - {{source}}"
+          }
+        ],
+        "gridPos": {"h": 8, "w": 24, "x": 0, "y": 20}
+      }
+    ],
+    "refresh": "5s",
+    "schemaVersion": 27,
+    "version": 1
+  }
+}
+
+
+
+

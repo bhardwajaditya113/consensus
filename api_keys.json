@@ -1,0 +1,24 @@
+{
+  "keys": {
+    "linkedin": [
+      {
+        "key": "example_linkedin_key_1",
+        "name": "LinkedIn Key 1",
+        "added": "2025-12-12T10:43:02.844072"
+      },
+      {
+        "key": "example_linkedin_key_2",
+        "name": "LinkedIn Key 2",
+        "added": "2025-12-12T10:43:02.844275"
+      }
+    ],
+    "crunchbase": [
+      {
+        "key": "example_crunchbase_key_1",
+        "name": "Crunchbase Key 1",
+        "added": "2025-12-12T10:43:02.844446"
+      }
+    ]
+  },
+  "rate_limits": {}
+}

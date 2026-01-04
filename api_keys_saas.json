@@ -1,0 +1,22 @@
+{
+  "demo-api-key-12345": {
+    "name": "Demo API Key",
+    "created": "2024-12-13",
+    "limit_month": 100000,
+    "usage": {
+      "2025-12-13": 330
+    }
+  },
+  "test-api-key-12345": {
+    "name": "Test API Key",
+    "created": "2024-12-13",
+    "limit_month": 100000,
+    "usage": {}
+  },
+  "free-tier-key-2024": {
+    "name": "Free Tier Key",
+    "created": "2024-12-13",
+    "limit_month": 10000,
+    "usage": {}
+  }
+}
